@@ -15,7 +15,7 @@ int main() {
         float curr_avg=0.0;
         for(int j=0;j<4;j++) {
             curr_row+=sheet[i][j];
-            printf("%d    ",sheet[i][j]);
+            printf("%d     ",sheet[i][j]);
             if(j==3) {
                 curr_avg=curr_row/4.0;
                 printf("%d    %.2f",curr_row,curr_avg);
